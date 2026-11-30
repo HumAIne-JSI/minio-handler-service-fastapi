@@ -1,0 +1,10 @@
+fastapi==0.100.0  # Latest version as of Dec 2024
+uvicorn==0.22.0   # For running the FastAPI app
+python-dotenv==1.0.0  # For environment variable management
+minio==7.1.16  # Python MinIO SDK
+requests==2.31.0  # For interacting with Keycloak
+pydantic==2.0.3  # Used for schemas and data validation
+pytest==7.4.0  # For testing
+httpx==0.25.0  # For async HTTP requests (if required)
+python-multipart 
+redis==4.6.0 # To use redis for caching
